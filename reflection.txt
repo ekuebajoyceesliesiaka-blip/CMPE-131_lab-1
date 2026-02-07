@@ -1,0 +1,1 @@
+Using branches is a powerful and safe way for a team of software engineers to collaborate because each person can work on features independently without affecting the main codebase. This keeps the main branch stable.Branches prevent unfinshed works, and help with eliminationg overwriting teammates work.
